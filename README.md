@@ -24,5 +24,8 @@ python3 coloringKnightsTour.py
   インストールされていることを確認してください。
 - pygame (ライセンス: LGPL v2.1)
   https://github.com/pygame/pygame
+```bash
+pip install pygame
+```
 # ライセンス
   このリポジトリはMIT ライセンスに基づいて提供されます。詳しくはLICENSEをご覧ください。
